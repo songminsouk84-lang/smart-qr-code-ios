@@ -14,7 +14,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.smartqrcode.app
         MARKETING_VERSION: "1.0.0"
-        CURRENT_PROJECT_VERSION: "179672061"
+        CURRENT_PROJECT_VERSION: "179672109"
         INFOPLIST_FILE: Sources/Info.plist
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         SWIFT_VERSION: "5.9"
